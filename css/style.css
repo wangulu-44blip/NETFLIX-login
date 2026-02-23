@@ -1,0 +1,61 @@
+body{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+.main{
+    height: 100vh;
+    width: 100%;
+    background-image: url(/css/images/netflix\ log\ \ f2.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inside{
+    height: 70%;
+    width: 30%;
+    background-color: rgba(o, o, 0, 783);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: wheat;
+}
+
+.inside{
+    height: 8%;
+    width:80% ;
+    margin: 10px;
+}
+
+.inside{
+    height: 8%;
+    width: 80%;
+    /* background-color:aqua; */
+    display: flex;
+    justify-content: space-between;
+}
+    
+    .line input{
+        height:50% ;
+        width:27% ;
+        margin-top: -1px;
+
+    }
+
+.line p{
+    font-size: 20px;
+    margin-top: -2px;
+    margin-right: 50px;
+}
+
+
+
+
+
+
+
+
